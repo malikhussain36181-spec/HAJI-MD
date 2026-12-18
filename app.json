@@ -1,11 +1,10 @@
 {
-  "name": "JAWAD-MD",
+  "name": "HAJI-MD",
   "version": "3.0.0",
-  "description": "Javascript WhatsApp bot made by Jᴀᴡᴀᴅ TᴇᴄʜX",
-  "website": "https://files.catbox.moe/neni8p.jpg",
+  "description": "Javascript WhatsApp bot made by HAJI",
   "logo": "https://files.catbox.moe/neni8p.jpg",
-  "keywords": ["jawad-md", "JAWAD XMD","jawad xmd","JAWAD-MD"],
-  "repository": "https://github.com/JawadTechXD/JAWAD-MD",
+  "keywords": ["haji-md", "HAJI XMD","haji xmd","HAJI-MD"],
+  "repository": "https://github.com/HajiAhmad36/HAJI-MD",
   "success_url": "/",
   "stack": "container",
   "env": {
@@ -22,7 +21,7 @@
     "OWNER_NAME": {
       "description": "Put Owner Name Here",
       "required": true,
-      "value": "JawadTechX"
+      "value": "HAJI"
     },
     "BOT_PIC": {
       "description": "add a pic url for bot dp",
@@ -84,7 +83,6 @@
       "required": true,
       "value": "online"
     },
-    
     "ANTILINK": {
       "description": "Enter 'true' to delete links and kick the user automatically or 'delete' to delete the links without kicking the user or 'warn' to warn users 3 times before kicking them. You can set up this later using .antilink",
       "required": false,
@@ -105,7 +103,6 @@
       "required": false,
       "value": "false"
     },
-
     "AUTO_BLOCK": {
       "description": "Provide country codes you want the bot to automatically block",
       "required": false,
@@ -124,18 +121,17 @@
     "ANTICALL_MSG": {
       "description": "Put Your own Anticall Message the bot will send after rejecting calls",
       "required": false,
-      "value": "*_📞 Auto Call Reject Mode Activated by JAWAD-MD. 📵 No Calls Allowed!_*"
+      "value": "*_📞 Auto Call Reject Mode Activated by HAJI-MD. 📵 No Calls Allowed!_*"
     },
     "BOT_NAME": {
       "description": "You can edit this but maintain font style for uniformity. Use 'Fonts Type Keyboard' for styles.",
       "required": false,
-      "value": "JAWAD-MD"
+      "value": "HAJI-MD"
     },
-    
     "PACK_NAME": {
       "description": "You can enter your sticker pack name.",
       "required": false,
-      "value": "JAWAD-MD"
+      "value": "HAJI-MD"
     },
     "PREFIX": {
       "description": "Your Bot Prefix (default: .) You can put your own custom prefix",
@@ -154,4 +150,4 @@
       "url": "heroku/nodejs"
     }
   ]
-  }
+}
