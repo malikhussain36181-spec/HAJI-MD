@@ -1,5 +1,5 @@
 <h1 align="center" style="font-family: 'Orbitron', sans-serif; font-size: 42px; color: #00FFFF; text-shadow: 4 0 10px #00FFFF, 0 0 25px #0088FF;">
-𝗝𝗔𝗪𝗔𝗗-𝗠𝗗
+HAJI-MD
 </h1>
 
 ---
@@ -10,17 +10,17 @@
 
 ---
 
-<h2 align="center">📊 JAWAD-MD Analytics </h2> 
+<h2 align="center">📊 HAJI-MD Analytics </h2> 
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=JawadYT36&label=Profile+Views&color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/stars/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/forks/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/repo-size/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/last-commit/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=HajiAhmad36&label=Profile+Views&color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/stars/HajiAhmad36/HAJI-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/forks/HajiAhmad36/HAJI-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/repo-size/HajiAhmad36/HAJI-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/last-commit/HajiAhmad36/HAJI-MD?color=ff00ff&style=flat-square" />
 
 </div>
 
@@ -35,7 +35,7 @@
 <p align="center"><strong>Limited Server 👻</strong></p>
 
 <p align="center">
-  <a href="https://jawadtech-vps.onrender.com" target="_blank">
+  <a href="https://haji-vps.onrender.com" target="_blank">
     <img 
       src="https://img.shields.io/badge/🚀 Deploy_from_Free_VPS-ffI0XOI?style=for-the-badge&logo=github&logoColor=white" 
       alt="Deploy Button"
@@ -46,19 +46,13 @@
 
 ---
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/JawadTechXD/JawadTechXD/refs/heads/main/jawadmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
-</div>
-
----
-
 <h2 align="center">🛰️ Deployment Steps</h2>
 
 <div style="background: #000000; border: 1px solid #00ffff; border-radius: 15px; padding: 20px; box-shadow: 0 0 15px #00ffff; margin-bottom: 30px;">
 
   <div style="background: #111111; padding: 15px; border-radius: 10px; border-left: 4px solid #ff00ff;">
     <p style="color: #00ffff; font-size: 16px;">🚀 First, star & fork the repo using the button below:</p>
-    <a href='https://github.com/JawadYT36/JAWAD-MD/fork' target="_blank">
+    <a href='https://github.com/HajiAhmad36/HAJI-MD/fork' target="_blank">
       <img src='https://img.shields.io/badge/FORK_REPOSITORY-008000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000'/>
     </a>
   </div>
@@ -71,7 +65,7 @@
     <p style="color: #ff00ff; font-size: 16px;">📦 Next, deploy using your preferred method (Heroku, Railway, etc.)</p>
     <ul style="color: #ffffff; line-height: 1.6;">
       <li>📁 Clone or fork the repository</li>
-      <li>⚙️ Add your <code>.config</code> variables</li>
+      <li>⚙️ Add your `.config` variables</li>
       <li>🚀 Deploy using platform buttons or manual setup</li>
     </ul>
   </div>
@@ -82,16 +76,15 @@
 
 ## 🚀 Pairing Dashboard
 
-> Securely link your device using the official JAWAD-MD pairing portals below: if connection issues may require vpn activation to fix this issue.
+> Securely link your device using the official HAJI-MD pairing portals below: if connection issues may require vpn activation to fix this issue.
 
 <div align="center" style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; padding:20px;">
 
-  <!-- Link 1 -->
   <div style="background:#0f0f0f; border:2px solid #00FFFF; border-radius:10px; padding:15px 25px; box-shadow:0 0 12px #00ffff; min-width:250px; text-align:center;">
     <p style="color:#ffffff; font-family:sans-serif; margin-bottom:8px;">
       🔗 <strong>Pairing Server 01</strong>
     </p>
-    <a href="https://khanxmd-pair.onrender.com"target="_blank">
+    <a href="https://haji-md-pair.onrender.com" target="_blank">
       <img src="https://img.shields.io/badge/PAIR_CODE_1-F0FF00?style=for-the-badge&logo=matrix&logoColor=white&labelColor=0d0d0d"/>
     </a>
   </div>
@@ -100,17 +93,16 @@
 
 ## 📡 DEPLOYMENT SITES
 
-<p align="center">Deploy your <strong>JAWAD-MD Bot</strong> with one click on your favorite hosting platforms.</p>
-
+<p align="center">Deploy your <strong>HAJI-MD Bot</strong> with one click on your favorite hosting platforms.</p>
 
 <div align="center">
   <table>
     <tr>
-      <td><a href="https://dashboard.heroku.com/new?template=https://github.com/JawadTechXD/JAWAD-MD" target="_blank"><img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white&labelColor=000000&color=00ffff"/></a></td>
+      <td><a href="https://dashboard.heroku.com/new?template=https://github.com/HajiAhmad36/HAJI-MD" target="_blank"><img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white&labelColor=000000&color=00ffff"/></a></td>
       <td><a href="https://talkdrove.com" target="_blank"><img src="https://img.shields.io/badge/TalkDrove-6971FF?style=for-the-badge&logo=github&logoColor=white&labelColor=000000"/></a></td>
     </tr>
     <tr>
-      <td><a href="https://app.koyeb.com/services/deploy?type=git&repository=JawadTechXD/JAWAD-MD" target="_blank"><img src="https://img.shields.io/badge/Koyeb-FF009D?style=for-the-badge&logo=koyeb&logoColor=white&labelColor=000000"/></a></td>
+      <td><a href="https://app.koyeb.com/services/deploy?type=git&repository=HajiAhmad36/HAJI-MD" target="_blank"><img src="https://img.shields.io/badge/Koyeb-FF009D?style=for-the-badge&logo=koyeb&logoColor=white&labelColor=000000"/></a></td>
       <td><a href="https://railway.app/new" target="_blank"><img src="https://img.shields.io/badge/Railway-FF8700?style=for-the-badge&logo=railway&logoColor=white&labelColor=000000"/></a></td>
     </tr>
     <tr>
@@ -126,52 +118,9 @@
 
 > ⚠️ Note: After deployment, use the .restart command to improve the bot's performance.
 
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://jawadtech-vps.onrender.com" target="_blank">
-        <img alt="Deploy Free On VPS" src="https://img.shields.io/badge/Deploy%20Free%20On%20VPS-1E90FF?style=for-the-badge&logo=linux&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://github.com/JawadTechXD/JAWAD-MD" target="_blank">
-        <img alt="View Workflow Codes" src="https://img.shields.io/badge/View-Workflow%20Codes-FF0076?style=for-the-badge&logo=gitlab&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-</table>  
-
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://github.com/JawadTechXD/JAWAD-MD" target="_blank">
-        <img alt="Deploy From New Repo" src="https://img.shields.io/badge/Deploy-New%20Version-4CAF50?style=for-the-badge&logo=vercel&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-</table>  
-
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://github.com/JawadTechXD/JAWAD-MD/archive/refs/heads/main.zip" target="_blank">
-        <img alt="Panel Zip File" src="https://img.shields.io/badge/View-Panel%20Codes-FF0000?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<hr>
-<p align="center"><i>✨ Keep your bot updated regularly to enjoy the latest features and patches.</i></p>
-
 ---
 
-## ✨ JAWAD-MD Features
+## ✨ HAJI-MD Features
 
 - 🤖 WhatsApp Multi-Device Support
 - 🔁 Anti-Delete (Text + Media)
@@ -206,30 +155,14 @@
 ---
 
 <h2 align="center" style="color:#9D00FF; font-family:monospace; font-size:26px;">
-🧾 PROJECT STATS JAWAD-MD
+🧾 PROJECT STATS HAJI-MD
 </h2>
 
 <div align="center" style="margin-top: 12px; margin-bottom: 20px; background:#0b0b0b; padding: 25px; border-radius: 12px; border: 2px solid #9D00FF; box-shadow: 0 0 20px #9D00FF; width: 95%;">
 
-<a href="https://github.com/JawadYT36" target="_blank">
-  <img src="https://github-readme-stats.vercel.app/api?username=JawadYT36&show_icons=true&theme=tokyonight&border_color=9D00FF&title_color=00ffff&icon_color=00ffff&text_color=ffffff" width="420" alt="GitHub Stats"/>
+<a href="https://github.com/HajiAhmad36" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api?username=HajiAhmad36&show_icons=true&theme=tokyonight&border_color=9D00FF&title_color=00ffff&icon_color=00ffff&text_color=ffffff" width="420" alt="GitHub Stats"/>
 </a>
-
-</div>
-
----
-
-<h2 align="center" style="color:#ff00ff; font-family:monospace; font-size:26px;">
-🧠 DEVELOPER NOTICE
-</h2>
-
-<div align="center" style="background:#0d0d0d; border:2px dashed #ff00ff; border-radius:12px; padding:20px; width:90%; box-shadow:0 0 15px #ff00ff;">
-
-<p style="color:#ffffff; font-size:15px; font-family:sans-serif;">
-🚫 This project is <strong>NOT FOR SALE</strong> and is provided for educational and personal use only.<br><br>
-📛 <strong>Do not use without giving proper credit</strong> to the original author.<br><br>
-🛑 Unauthorized selling, re-uploading, or branding as your own is strictly prohibited.
-</p>
 
 </div>
 
@@ -271,5 +204,5 @@ You are free to use, modify, and distribute it under the terms of this license.
 <h3 align="center">🙏 Thanks for using!</h3>
 <p align="center">
   If you like this project, consider giving it a ⭐ on GitHub.<br>
-  Made with ❤️ by <a href="https://github.com/JawadYT36">JawadTechX</a>
+  Made with ❤️ by <a href="https://github.com/HajiAhmad36">HAJI</a>
 </p>
