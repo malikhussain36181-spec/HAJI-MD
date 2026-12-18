@@ -31,7 +31,7 @@
     "OWNER_NUMBER": {
       "description": "Put only one Owner Number Here ie 92xxxxx",
       "required": true,
-      "value": "923427582273"
+      "value": "923247761728"
     },
     "ANTI_DELETE": {
       "description": "Can be set to 'inboxonly' to recover for personal chats only, 'chatsonly' to recover for groups and personal chats only or 'true' to recover all chats and status updates. Default is 'false'. You can set up this later using .antidelete",
